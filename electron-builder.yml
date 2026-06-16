@@ -1,0 +1,14 @@
+appId: com.mcpchecker.app
+productName: MCP Checker
+directories:
+  output: dist
+files:
+  - out/**/*
+  - node_modules/**/*
+  - package.json
+win:
+  target: nsis
+mac:
+  target: dmg
+linux:
+  target: AppImage
